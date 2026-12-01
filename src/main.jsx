@@ -6,10 +6,13 @@ import './index.css';
 
 // Main would only import the App component 
 // anf the app component would contain everything together
-createRoot(document.getElementById('root')).render( //finds the empty div with id root in index.html
-  <StrictMode> //dev helper that warns u abt common mistakes
-    <BrowserRouter> //turns on routing for everything inside it, which is why we installed react-router-dom. Any component under it can use routes and links.
-      <App /> // the app component
+createRoot(document.getElementById('root')).render( // finds the empty div with id root in index.html
+  <StrictMode>
+    {/* dev helper that warns you about common mistakes */}
+    <BrowserRouter>
+      {/* turns on routing for everything inside it, which is why we installed react-router-dom. Any component under it can use routes and links. */}
+      <App />
+      {/* the app component */}
     </BrowserRouter>
   </StrictMode>
 );
