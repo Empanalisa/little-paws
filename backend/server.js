@@ -3,12 +3,17 @@ import express from 'express'
 import cors from 'cors'
 import mongoose from 'mongoose'
 
+//import routes handling
+import authRoutes from './routes/auth.js'
+
 //initialize express. create the server app
 const app =express()
 
 //make the server use cors and express , middleware.
 app.use(cors())
 app.use(express.json())
+//make the server use our routes
+app.use('/api/auth', authRoutes)
 
 //routes
 app.get("/api/health", (req, res) => {
